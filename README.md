@@ -1,0 +1,1 @@
+Sorry this is vs code. I had a lot of trouble with intellij so i made a last ditch effort to switch to vs code amd it almost costed me this project due to me not finding out how to make two seperate repos on vs. 
