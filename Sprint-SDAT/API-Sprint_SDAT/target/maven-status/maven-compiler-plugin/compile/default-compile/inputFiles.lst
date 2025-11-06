@@ -1,0 +1,17 @@
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/FlightsApiApplication.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/config/DataLoader.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/dto/AircraftAirportsDTO.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/dto/CityAirportsDTO.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/dto/PassengerAircraftDTO.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/dto/PassengerAirportsDTO.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/model/Aircraft.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/model/Airport.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/model/City.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/model/Passenger.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/repo/AircraftRepository.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/repo/AirportRepository.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/repo/CityRepository.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/repo/PassengerRepository.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/web/CrudControllers.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/web/HealthController.java
+/Users/keyin/Sprint-SDAT/API-Sprint_SDAT/src/main/java/com/sprintweek/flightsapi/web/QueryController.java

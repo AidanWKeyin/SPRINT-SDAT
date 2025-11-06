@@ -1,0 +1,7 @@
+com/sprintweek/cli/ApiClient.class
+com/sprintweek/cli/FlightService.class
+com/sprintweek/cli/dto/PassengerAircraftDTO.class
+com/sprintweek/cli/dto/AircraftAirportsDTO.class
+com/sprintweek/cli/dto/CityAirportsDTO.class
+com/sprintweek/cli/Main.class
+com/sprintweek/cli/dto/PassengerAirportsDTO.class

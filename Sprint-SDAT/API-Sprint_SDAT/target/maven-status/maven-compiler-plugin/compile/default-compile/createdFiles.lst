@@ -1,0 +1,17 @@
+com/sprintweek/flightsapi/dto/CityAirportsDTO.class
+com/sprintweek/flightsapi/web/CrudControllers.class
+com/sprintweek/flightsapi/web/HealthController.class
+com/sprintweek/flightsapi/dto/AircraftAirportsDTO.class
+com/sprintweek/flightsapi/dto/PassengerAirportsDTO.class
+com/sprintweek/flightsapi/model/Airport.class
+com/sprintweek/flightsapi/repo/AirportRepository.class
+com/sprintweek/flightsapi/web/QueryController.class
+com/sprintweek/flightsapi/repo/CityRepository.class
+com/sprintweek/flightsapi/repo/AircraftRepository.class
+com/sprintweek/flightsapi/model/City.class
+com/sprintweek/flightsapi/repo/PassengerRepository.class
+com/sprintweek/flightsapi/FlightsApiApplication.class
+com/sprintweek/flightsapi/config/DataLoader.class
+com/sprintweek/flightsapi/model/Aircraft.class
+com/sprintweek/flightsapi/dto/PassengerAircraftDTO.class
+com/sprintweek/flightsapi/model/Passenger.class
